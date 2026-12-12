@@ -133,10 +133,6 @@ JavaScript • Supabase • PWA • IndexedDB
 <a href="https://github.com/DanielYTLu/my-restaurant">
 View Project →
 </a>
-&nbsp;•&nbsp;
-<a href="https://my-restaurant-danielytlu.vercel.app">
-Live Demo →
-</a>
 
 </td>
 
