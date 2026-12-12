@@ -115,6 +115,50 @@ View Project →
 </td>
 
 </tr>
+
+<tr>
+
+<td width="50%">
+
+## 🍽️ 食光 Shiguang
+
+Offline-First Restaurant Journal PWA
+
+Save favorite spots with photos, menus and weekly hours, then share lists with friends via invite codes. Works offline and syncs when back online.
+
+JavaScript • Supabase • PWA • IndexedDB
+
+<a href="https://github.com/DanielYTLu/my-restaurant">
+View Project →
+</a>
+&nbsp;•&nbsp;
+<a href="https://my-restaurant-danielytlu.vercel.app">
+Live Demo →
+</a>
+
+</td>
+
+<td width="50%">
+
+## 📦 宿物 Shuwu
+
+Mobile-First Personal Inventory App
+
+"Your things, remembered." Track items by space and location, consumables, shopping lists, loans, expiry reminders, audits and moving boxes.
+
+React • TypeScript • Zustand • Tailwind
+
+<a href="https://github.com/DanielYTLu/Item_list_App">
+View Project →
+</a>
+&nbsp;•&nbsp;
+<a href="https://itemlist-beryl.vercel.app">
+Live Demo →
+</a>
+
+</td>
+
+</tr>
 </table>
 
 ---
